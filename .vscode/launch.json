@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+
+    "configurations": [
+        {
+            "name": "Depurar Plantilla programa C/C++",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/debug/mi_programa",
+            "cwd": "${workspaceFolder}",
+            "args": [],
+
+            "windows": {
+                "program": "${workspaceFolder}/build/debug/mi_programa.exe"
+            }
+        }
+    ]
+}

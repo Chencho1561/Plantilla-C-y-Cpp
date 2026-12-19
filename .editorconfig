@@ -1,0 +1,24 @@
+# Indica que este es el archivo de configuración raíz.
+# Impide buscar otros archivos .editorconfig en directorios superiores.
+root = true
+
+# Aplica las siguientes reglas a todos los archivos.
+[*]
+
+# Establece UTF-8 como codificación de caracteres.
+charset = utf-8
+
+# Utiliza LF como formato de salto de línea.
+end_of_line = lf
+
+# Garantiza que los archivos terminen con un salto de línea.
+insert_final_newline = true
+
+# Elimina los espacios innecesarios al final de cada línea.
+trim_trailing_whitespace = true
+
+# Utiliza espacios en lugar de tabulaciones para la indentación.
+indent_style = space
+
+# Establece una indentación de cuatro espacios por nivel.
+indent_size = 4

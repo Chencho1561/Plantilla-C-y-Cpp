@@ -1,0 +1,27 @@
+# Compilation
+build/
+out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# CMake
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Cache
+.cache/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+
+

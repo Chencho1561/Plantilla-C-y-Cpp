@@ -1,0 +1,7 @@
+/build/
+/out/
+/simulacion
+/simulacion.exe
+*.o
+*.obj
+/oscilador.csv
